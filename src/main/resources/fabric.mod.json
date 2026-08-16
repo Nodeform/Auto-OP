@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "selfop",
+	"version": "${version}",
+	"name": "SelfOp",
+	"description": "Lets whitelisted players op/deop themselves at any time via /selfop.",
+	"authors": ["you"],
+	"contact": {},
+	"license": "MIT",
+	"icon": "",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.selfop.SelfOpMod"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
